@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Dataset (too large for Git)
+dataset/
+
+# Model files
+models/*.h5
+models/*.pt
+models/*.pth
+models/*.onnx
+models/*.pkl
+
+# Notebooks checkpoints
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Samples output
+samples/output/
