@@ -1,0 +1,13 @@
+torch
+torchaudio
+librosa
+soundfile
+numpy
+scipy
+matplotlib
+streamlit
+demucs
+noisereduce
+seaborn
+scikit-learn
+jupyter
