@@ -2,8 +2,7 @@
 
 **AI-Powered Vocal Separation & Smart Equalizer**
 
-A Python ML + DSP project that combines deep learning with digital signal processing for professional audio manipulation — featuring a beautiful Flask web interface with a dark-themed, responsive UI.
-//right now it is hosting it on localhost:8501 and streamlit is used for the web interface
+A Python ML + DSP project that combines deep learning with digital signal processing for professional audio manipulation.
 ---
 
 ## ✨ Features
