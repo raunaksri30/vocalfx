@@ -9,7 +9,7 @@ __pycache__/
 venv/
 env/
 
-# Dataset (too large for Git)
+# Dataset 
 dataset/
 
 # Model files
